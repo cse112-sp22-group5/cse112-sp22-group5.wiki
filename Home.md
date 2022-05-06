@@ -1,6 +1,6 @@
 # Welcome to the Productoro wiki!
 
-![Team Logo]() 
+![Team Logo](admin/cse112/misc/Team_Logo.jpg) 
 ## Meet the 10x Racoons!
 
 * Allan Tan
