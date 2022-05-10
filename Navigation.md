@@ -1,0 +1,52 @@
+# Table of Contents
+1. [Source](##Source)
+2. [Specs](##Specs)
+
+
+## Source 
+This folder contains all the code for the project! It includes the following files: **HTML**, **CSS**, **Javascript**, and **Tests**. 
+
+<pre>
++-- source/  
+|         +-- timer.js  
+|         +-- breakReminder.js
+|         +-- help.js
+|         +-- notifications.js
+|         +-- progress-bar.js
+|         +-- color-change.js
+|         +-- productoro.html
+|         +-- styles.css
+|         +-- __tests__/
+|                      +-- timer.test.js
+|                      +-- help.test.js
+|                      +-- notifications.test.js
+|                      +-- notifications.showNotif.test.js
+|                      +-- progressBar.test.js
+|                      +-- colorChange.test.js
+|         +-- img/
+|                +-- dream-team-logo.png
+|                +-- settings-icon.png
+|                +-- tomato.png
+</pre>
+
+### HTML
+- ***productoro.html*** - main html and structure of the pomodoro timer 
+
+### CSS 
+- ***styles.css*** - main and all styling for productoro.html
+
+### Javascript 
+- ***timer.js*** - 
+- ***breakReminder.js*** - 
+- ***color-change.js*** - 
+- ***help.js*** - 
+- ***notifications.js*** - 
+- ***progress-bar.js*** - 
+Besides the files themselves, function descriptions are implemented through JSDocs located here: [JSDocs]()
+
+### Assets 
+Assets such as **images** and **audio** files are located in folders called **img** and **audio**
+
+## Specs 
+This folder contains the project's specification. These include
+
