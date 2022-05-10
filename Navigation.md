@@ -48,5 +48,16 @@ Besides the files themselves, function descriptions are implemented through JSDo
 Assets such as **images** and **audio** files are located in folders called **img** and **audio**
 
 # Specs 
-This folder contains the project's specification. These include
-
+This folder contains the project's specification. These include files like **Architectural Design Records(ADR)**, **High Level Diagrams**, **User Stories**, and more. 
+<pre>
++-- specs/  
+|         +-- adr/
+|         +-- brainstorm/
+|         +-- interface/
+|         +-- pitch/
+|         +-- system-diagrams/
+|         +-- users/
+|         +-- branch-pull-request.md
+|         +-- roadmap.md
+|         +-- specs.md
+</pre>
