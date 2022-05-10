@@ -1,9 +1,9 @@
 # Table of Contents
-1. [Source](##Source)
-2. [Specs](##Specs)
+1. [Source](#Source)
+2. [Specs](#Specs)
 
 
-## Source 
+# Source 
 This folder contains all the code for the project! It includes the following files: **HTML**, **CSS**, **Javascript**, and **Tests**. 
 
 <pre>
@@ -47,6 +47,6 @@ Besides the files themselves, function descriptions are implemented through JSDo
 ### Assets 
 Assets such as **images** and **audio** files are located in folders called **img** and **audio**
 
-## Specs 
+# Specs 
 This folder contains the project's specification. These include
 
