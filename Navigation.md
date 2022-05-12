@@ -61,3 +61,19 @@ This folder contains the project's specification. These include files like **Arc
 |         +-- roadmap.md
 |         +-- specs.md
 </pre>
+
+- ***branch-pull-request.md*** - **Team 10**'s workflow. For **Team 5**'s workflow, go to wiki pages [Local Environment Setup](Local-Environment-Setup) and [Branch and Pull Requests](Branch-and-Pull-Requests)
+- ***roadmap.md*** - **Team 10**'s roadmap for the project. **Team 5** is following the same roadmap 
+- ***specs.md*** - **Team 10**'s specifications. **Team 5** is following the same specifications
+
+### ADR
+
+### Brainstorm 
+
+### Interface 
+
+### Pitch 
+
+### System Diagrams 
+
+### Users
