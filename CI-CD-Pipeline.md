@@ -1,6 +1,6 @@
 # CI/CD Pipeline
 
-![workflow diagram]()
+![workflow diagram](https://github.com/cse112-sp22-group5/cse112-sp22-group5/blob/develop/specs/pipeline/cicd-pipeline.png)
 
 ## Local Pipeline
 
@@ -13,7 +13,7 @@ In order to discover errors and styling issues before doing a PR, we configured 
 
 And that should be it. Now, whenever you want to commit anything, eslint and prettier should run automatically and you should see something like this each time (depending on whether you pass the checks):
 
-![](https://github.com/cse112-sp22-group5/cse112-sp22-group5/blob/develop/specs/images/local-checks.png)
+![local checks](https://github.com/cse112-sp22-group5/cse112-sp22-group5/blob/develop/specs/pipeline/local-checks.png)
 
 
 ## Remote Pipeline
