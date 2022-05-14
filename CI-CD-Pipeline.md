@@ -9,7 +9,7 @@ In order to discover errors and styling issues before doing a PR, we configured 
 1. Install npm
 > - First download [nvm](https://github.com/nvm-sh/nvm#installing-and-updating) (the node version manager)
 > - Then run ```nvm install-latest-npm``` to download the latest version of npm
-2. Run ```npm install``` to download all dev dependencies
+2. Run ```npm install``` to download all dependencies
 
 And that should be it. Now, whenever you want to commit anything, eslint and prettier should run automatically and you should see something like this each time (depending on whether you pass the checks):
 
