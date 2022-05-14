@@ -20,7 +20,7 @@ And that should be it. Now, whenever you want to commit anything, eslint and pre
   ```shell
   git commit --no-verify
   ```
-2. This will ignore all commit hooks (including `eslint`, `prettier`, and `commitlint`), and let you commit.
+2. This will ignore all commit hooks (including `eslint` and `prettier`), and let you commit.
 3. Please please _please_ use this very sparingly. The entire point of these linters is to make sure standards are followed, so bypassing it ruins the point.
 
 ## Remote Pipeline
