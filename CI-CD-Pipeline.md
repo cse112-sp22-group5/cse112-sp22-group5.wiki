@@ -1,3 +1,32 @@
 # CI/CD Pipeline
 
 ![workflow diagram]()
+
+## Local Pipeline
+
+In order to discover errors and styling issues before doing a PR, we configured local linters (prettier and eslint) in the repository. In order to set up the linters in your local work environment, do the following steps:
+
+1. Install npm
+> - First download [nvm](https://github.com/nvm-sh/nvm#installing-and-updating) (the node version manager)
+> - Then run ```nvm install-latest-npm``` to download the latest version of npm
+2. Run ```npm install``` to download all dev dependencies
+
+And that should be it. Now, whenever you want to commit anything, eslint and prettier should run automatically and you should see something like this each time (depending on if you pass the checks or not):
+
+![local check]()
+
+
+## Remote Pipeline
+
+To make sure the code we merge into our 'develop' and 'master' branch works and is reliable and maintainable, we set up some workflows to run for different scenarios.
+
+### Pull Request to Develop/Master Branch
+
+Each time there is a pull request to the develop and master branch, the following checks/steps are run:
+
+1. ESLint for linting
+2. Jest for Unit Testing
+3. Cypress for End-to-End testing
+4. JSDocs to create documentation of our code
+5. Preview site for manual testing
+6. Codacy for code quality checks
