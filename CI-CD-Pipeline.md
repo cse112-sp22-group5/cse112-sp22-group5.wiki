@@ -15,6 +15,13 @@ And that should be it. Now, whenever you want to commit anything, eslint and pre
 
 ![local checks](https://github.com/cse112-sp22-group5/cse112-sp22-group5/blob/develop/specs/pipeline/local-checks.png)
 
+### Bypassing linters
+1. If in the event of an emergency and you NEED to get the commit onto GitHub, please run the following command:
+  ```shell
+  git commit --no-verify
+  ```
+2. This will ignore all commit hooks (including `eslint`, `prettier`, and `commitlint`), and let you commit.
+3. Please please _please_ use this very sparingly. The entire point of these linters is to make sure standards are followed, so bypassing it ruins the point.
 
 ## Remote Pipeline
 
