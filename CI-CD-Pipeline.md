@@ -11,9 +11,9 @@ In order to discover errors and styling issues before doing a PR, we configured 
 > - Then run ```nvm install-latest-npm``` to download the latest version of npm
 2. Run ```npm install``` to download all dev dependencies
 
-And that should be it. Now, whenever you want to commit anything, eslint and prettier should run automatically and you should see something like this each time (depending on if you pass the checks or not):
+And that should be it. Now, whenever you want to commit anything, eslint and prettier should run automatically and you should see something like this each time (depending on whether you pass the checks):
 
-![](cse112-sp22-group5/specs/images/)
+![](https://github.com/cse112-sp22-group5/cse112-sp22-group5/blob/develop/specs/images/local-checks.png)
 
 
 ## Remote Pipeline
