@@ -42,6 +42,7 @@ This folder contains all the code for the project! It includes the following fil
 - ***help.js*** - 
 - ***notifications.js*** - 
 - ***progress-bar.js*** - 
+
 Besides the files themselves, function descriptions are implemented through JSDocs located here: [JSDocs](https://productoro-docs--docs-vmfolclo.web.app/)
 
 ### Assets 
