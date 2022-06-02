@@ -37,3 +37,15 @@ Each time there is a pull request to the develop and master branch, the followin
 4. JSDocs to create documentation of our code
 5. Preview site for manual testing
 6. Codacy for code quality checks
+* Sign up for [Codacy](https://docs.codacy.com/getting-started/codacy-quickstart/) using your Github account and join the cse112-sp22-group5. 
+
+### Fixing Check Errors
+1. ESLint
+2. Jest
+3. Cypress
+4. JSDocs
+5. Preview site for manual testing
+6. Codacy
+* Go to the pull request tab and check the pull request that you are working on to see what the errors are
+![Screen Shot 2022-06-01 at 7 16 11 PM](https://user-images.githubusercontent.com/44111599/171534763-c4ba545f-041b-4523-8f98-fdd2e4958e5e.png)
+
