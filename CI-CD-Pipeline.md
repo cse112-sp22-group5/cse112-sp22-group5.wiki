@@ -37,7 +37,7 @@ Each time there is a pull request to the develop and master branch, the followin
 4. JSDocs to create documentation of our code
 5. Preview site for manual testing
 6. Codacy for code quality checks
-* Sign up for [Codacy](https://docs.codacy.com/getting-started/codacy-quickstart/) using your Github account and join the cse112-sp22-group5. 
+* Sign up for [Codacy](https://docs.codacy.com/getting-started/codacy-quickstart/) using your Github account and join cse112-sp22-group5. 
 
 ### Fixing Check Errors
 1. ESLint
