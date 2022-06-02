@@ -1,14 +1,13 @@
 # Style Guide
 
-## IDs and Classes
-Lower case with dashes
+## Class and Id
+Lower case separated with dashes
 
-Ex) id="task-list-container"
+`class='example-class-name'`
 
-Ex) class="text-center"
+`id='example-id-name'`
 
-## Javascript Functions and Variables
-Camelcase
-
-Ex) function addButton() {}
+## JavaScript 
+### camelCase Function Names
+`function addButton(){ }`
 
