@@ -24,9 +24,10 @@ Before adding and committing changes,
 7. Add labels, use @mention to ask someone to review the pull request, or link projects or issues if necessary.
 8. Create pull request.
 9. Continue making commits to the branch if you still need to work on the feature and the pull request will keep track of them.
-10. Fix any merge conflicts.
-11. Once you are finished with the feature and there are no merge conflicts, merge pull request.
-12. Close pull request and delete branch if it is safe to do so.
+10. Fix any merge conflicts and check errors.
+11. Once you are finished with the feature, there are no merge conflicts, and all the checks pass; request 2 people to review your PR.
+12. Once both people approve of the PR, merge it.
+13. Close pull request and delete branch if it is safe to do so.
 
 ## Resources
 
