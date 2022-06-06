@@ -4,7 +4,7 @@
 
 ## Local Pipeline
 
-In order to discover errors and styling issues before doing a PR, we configured local linters (prettier and eslint) in the repository. In order to set up the linters in your local work environment, do the following steps:
+In order to discover errors and styling issues before doing a PR, we configured local linters (prettier and eslint) in the repository. In order to set up the linters in your local work environment, do the following steps on each branch:
 
 1. Install npm
 > - First download [nvm](https://github.com/nvm-sh/nvm#installing-and-updating) (the node version manager)
@@ -42,6 +42,7 @@ Each time there is a pull request to the develop and master branch, the followin
 ### Fixing Check Errors
 1. ESLint
 2. Jest
+* To run tests locally (recommended before pushing to repo), run `jest [name of test file]`
 3. Cypress
 4. JSDocs
 5. Preview site for manual testing
