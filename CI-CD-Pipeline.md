@@ -42,7 +42,7 @@ Each time there is a pull request to the develop and master branch, the followin
 ### Fixing Check Errors
 1. ESLint
 2. Jest
-* To run tests locally (recommended before pushing to repo), run `jest [name of test file]`
+* To run tests locally (recommended before pushing to repo), run `npm test [name of test file]`
 3. Cypress
 4. JSDocs
 5. Preview site for manual testing
