@@ -10,7 +10,7 @@
 * Evan Puzon
 * Jasmine Chen
 * Mudit Bajaj
-* Tim Dang
+* Them Dang
 
 ## Productoro
 Productoro is a new Pomodoro Timer application. Using the Pomodoro technique, Productoro breaks down work in to intervals called pomos as a means to enhances user time management and increase user productivity and focus. 
