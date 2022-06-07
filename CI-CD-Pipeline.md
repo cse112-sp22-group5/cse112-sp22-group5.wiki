@@ -15,6 +15,19 @@ And that should be it. Now, whenever you want to commit anything, eslint and pre
 
 ![local checks](https://github.com/cse112-sp22-group5/cse112-sp22-group5/blob/develop/specs/pipeline/local-checks.png)
 
+### How to run tests locally
+1. ESLint
+2. Jest (Unit Testing)
+* Run `npm test [name of test file]`
+3. Cypress (E2E Testing)
+* Run ```npm install cypress --save-dev``` and then ```node_modules/.bin/cypress open```
+4. JSDocs
+5. Preview site for manual testing
+6. Codacy
+* Sign up for [Codacy](https://docs.codacy.com/getting-started/codacy-quickstart/) using your Github account and join cse112-sp22-group5. 
+* Go to the pull request tab and check the pull request that you are working on to see what the errors are
+![Screen Shot 2022-06-01 at 7 16 11 PM](https://user-images.githubusercontent.com/44111599/171534763-c4ba545f-041b-4523-8f98-fdd2e4958e5e.png)
+
 ### Bypassing linters
 1. If in the event of an emergency and you NEED to get the commit onto GitHub, please run the following command:
   ```shell
@@ -37,16 +50,7 @@ Each time there is a pull request to the develop and master branch, the followin
 4. JSDocs to create documentation of our code
 5. Preview site for manual testing
 6. Codacy for code quality checks
-* Sign up for [Codacy](https://docs.codacy.com/getting-started/codacy-quickstart/) using your Github account and join cse112-sp22-group5. 
 
-### Fixing Check Errors
-1. ESLint
-2. Jest
-* To run tests locally (recommended before pushing to repo), run `npm test [name of test file]`
-3. Cypress
-4. JSDocs
-5. Preview site for manual testing
-6. Codacy
-* Go to the pull request tab and check the pull request that you are working on to see what the errors are
-![Screen Shot 2022-06-01 at 7 16 11 PM](https://user-images.githubusercontent.com/44111599/171534763-c4ba545f-041b-4523-8f98-fdd2e4958e5e.png)
+
+
 
