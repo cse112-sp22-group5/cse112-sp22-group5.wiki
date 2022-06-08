@@ -25,6 +25,7 @@ This folder contains code that directly affect the pomodoro timer itself!
 ### CSS 
 - ***styles.css*** - main styling for productoro.html
 - ***side-nav-bar.css*** - styling for the side navigation bar
+- ***styles-themes.css*** - different styling for the whole product
 
 ### JavaScript 
 - ***main.js*** - controller code handling all Pomodoro features  
