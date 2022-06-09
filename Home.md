@@ -1,6 +1,6 @@
 # Welcome to the Productoro wiki!
 
-![Team Logo](admin/cse112/misc/Team_Logo.jpg) 
+[[https://github.com/cse112-sp22-group5/cse112-sp22-group5/blob/master/admin/cse112/misc/Team_Logo.jpg|alt=octocat]]
 ## Meet the 10x Racoons!
 
 * Allan Tan
@@ -14,7 +14,7 @@
 
 ## Productoro
 Productoro is a new Pomodoro Timer application. Using the Pomodoro technique, Productoro breaks down work in to intervals called pomos as a means to enhances user time management and increase user productivity and focus. 
-[Productoro Link](https://productoro-b340e--dev-t5q2zrsv.web.app/)
+[Productoro Link](https://productoro-b340e.web.app/)
 [Demo Video Link](https://youtu.be/HGqff-ElEuk)
 
 ## Purpose
@@ -26,7 +26,7 @@ To use Productoro, follow these steps:
 2. After 25 minutes, the timer will stop and transition into your short, five minute break. You must click **Start** to begin the five minute break. At the end of the break, the timer will transition back into showing a countdown from 25 minutes.
 3. The pomos and breaks will continue to automatically transition with a long break occurring after every fourth pomo. During a pomo, **Reset** can be pressed to restart the current pomo. **Start** must be pressed again to begin the countdown on the timer. 
 
-Users can also customize the length of their time limits and their keyboard shortcuts and notifications preferences using the settings button in the top left corner of the screen.
+Users can also customize the length of their time limits and their keyboard shortcuts and notifications preferences using the sidebar on the left side of the screen and clicking the settings icon.
 
 ## Features
 Here is a list of features that come with productoro:
@@ -40,14 +40,14 @@ Here is a list of features that come with productoro:
 - Alarm 
 - Banner Notifications 
 - Keyboard shortcuts
-- Instructions modal 
-- Settings Modal to change times for different sessions and turn alarm and keyboard shortcuts on/off 
+- User walkthrough
+- Settings sidebar panel to change times for different sessions and turn alarm and keyboard shortcuts on/off 
 - Responsive Design
 - Task List
 - Timer Customization
 
 ## Build status
-Last update: 
+Last update: 06/08/2022
 
 All Cypress tests can be found at [<code>./cypress/integration/Productoro-Tests/UI-test.js</code>](./cypress/integration/Productoro-Tests/UI-tests.js).
 
